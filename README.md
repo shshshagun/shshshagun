@@ -1,73 +1,60 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Shagun</h1>
-<h3 align="center">Software Engineer </h3>
-
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=shshshagun">
-    <img src="https://komarev.com/ghpvc/?username=shshshagun&label=Profile%20views&color=00FFFF&style=flat-square" alt="shshshagun's profile views" />
+  <a href="https://shagun-portfolio-lemon.vercel.app/world">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-night.svg">
+      <img src="assets/header-day.svg" width="100%" alt="Shagun Soni, full-stack developer and AI explorer, standing in a blocky world with Barfi the dog and her five puppies">
+    </picture>
   </a>
 </p>
 
-## 📌 About Me
-- Hi, I’m Shagun — a Computer Science undergraduate focused on AI/ML and DevOps.
-- I’m interested in:
-- 🤖 Building machine learning models and practical AI systems
-- 📊 Data preprocessing, model optimization, and experimentation
-- ⚙️ CI/CD pipelines, containerization, and cloud deployment
-- 🐳 Docker, automation, and scalable infrastructure
-- I like turning ideas into working systems — from training models to deploying them reliably.
-- Currently learning, building, and refining real-world AI solutions with strong engineering practices.
-
-
-## 🧠 My Focus Areas
-- Web development
-- AI/ML
-- DevOps
-- Vibe-Coding
-
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shshshagun&theme=radical&hide_border=true&cache_seconds=86400" alt="shshshagun's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=shshshagun&theme=radical&radius=10" alt="shshshagun's Activity Graph" />
+  <a href="https://shagun-portfolio-lemon.vercel.app"><img src="assets/btn-portfolio.svg" height="44" alt="Dig into my portfolio"></a>
+  <a href="https://shagun-portfolio-lemon.vercel.app/world"><img src="assets/btn-world.svg" height="44" alt="Explore the 3D world"></a>
+  <a href="https://www.linkedin.com/in/shagun-soni-5ab818317/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:shagunsoni197@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
 </p>
 
+## <img src="assets/item_sign.svg" width="28" alt=""> About me
 
-## 🛠️ Languages & Tools
+Hi, I'm Shagun, a B.Tech student in Computer Science & Engineering (AI), with IBM, at SVIIT, Indore. I expect to graduate in 2027.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /></p>
+I like turning ideas into working systems, from training models to deploying them reliably. My focus areas are web development, AI/ML and DevOps. I'm open to internships, collaborative projects and full-time opportunities.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+## <img src="assets/chest_closed.svg" width="28" alt=""> Projects
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="48" height="48" style="margin: 4px;" /></p>
+| Project | Built with |
+|---|---|
+| <img src="assets/item_tunnel.svg" width="24" alt=""> **[HRT AI Inspection System](https://github.com/shshshagun/hrt-ai-inspection-system)** ([live](https://hrt-ai-inspection-system.vercel.app))<br>Detects tunnel cracks right in the browser and sizes them in mm, with a 3D digital twin. | Python, YOLOv8, ONNX, React, Node.js, MongoDB |
+| <img src="assets/item_mountain.svg" width="24" alt=""> **[GLOFWatch](https://glof-frontend.onrender.com)** (team of 2)<br>Flood early warning for 12 glacial lakes in the Indian Himalayan Region. | Python, XGBoost, React |
+| <img src="assets/item_chart.svg" width="24" alt=""> **[Stayline](https://github.com/shshshagun/Customer-Churn-Prediction-)**<br>Predicts customer churn from 7,000+ telecom records, with four models benchmarked. | Python, SQL, XGBoost, Keras, Streamlit |
+| <img src="assets/item_note.svg" width="24" alt=""> **[Heritage Dance Academy](https://github.com/shshshagun/python-internship-project)** ([live](https://online-dance-class-booking.onrender.com))<br>Class booking for a dance school with several branches. | Python, Django, JavaScript |
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /></p>
+## <img src="assets/item_pickaxe.svg" width="28" alt=""> Skills mined so far
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /></p>
+| Ore | Vein | Skills |
+|:-:|---|---|
+| <img src="assets/ore_gold.svg" width="36" alt="Gold ore"> | **Languages** | Python, JavaScript, TypeScript, C++, SQL |
+| <img src="assets/ore_sapphire.svg" width="36" alt="Sapphire ore"> | **ML & Data** | scikit-learn, XGBoost, TensorFlow/Keras, Pandas, NumPy, Streamlit |
+| <img src="assets/ore_ruby.svg" width="36" alt="Ruby ore"> | **Backend** | Flask, Django, Node.js, Express.js, REST APIs, Server-Sent Events |
+| <img src="assets/ore_diamond.svg" width="36" alt="Diamond ore"> | **Frontend** | React.js, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap |
+| <img src="assets/ore_amethyst.svg" width="36" alt="Amethyst ore"> | **Databases** | MongoDB, MySQL, Redis |
+| <img src="assets/ore_emerald.svg" width="36" alt="Emerald ore"> | **Tools** | Docker, GitHub Actions (CI/CD), Git/GitHub, Postman |
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+## <img src="assets/item_trophy.svg" width="28" alt=""> Advancements made
+
+- **Big Data Computing**, NPTEL Elite, IIT Kanpur
+- **Business Intelligence**, IBM
+- **Rapid Development for AI**, IBM
+- **Serverless Computing**, Cognitive Class (IBM)
+
+## <img src="assets/item_book.svg" width="28" alt=""> World stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shshshagun&layout=compact&theme=radical&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=shshshagun&hide_border=true&border_radius=0&background=1C1712&ring=74B550&fire=F0A43B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD75E&sideLabels=FFD75E&dates=C9C5BB&stroke=5D6063" height="170" alt="Shagun's GitHub contribution streak">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shshshagun&layout=compact&hide_border=true&border_radius=0&bg_color=1C1712&title_color=FFD75E&text_color=FFFFFF&langs_count=8" height="170" alt="Shagun's most used languages">
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shshshagun&label=Visitors%20spawned&color=3D7431&style=flat-square" alt="Profile view count">
 </p>
 
-## 🔗 Connect with Me
-<p align="left"> <a href="https://www.linkedin.com/in/shagun-soni-5ab818317/" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Shagun's LinkedIn"/></a> <a href="mailto:shagunsoni197@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Shagun's Email"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
-</div>
-
+<img src="assets/footer.svg" width="100%" alt="You reached bedrock. Thanks for digging!">
